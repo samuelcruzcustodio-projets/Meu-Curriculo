@@ -212,7 +212,7 @@
                         y: {
                             ticks: {
                                 autoSkip: false,
-                                callback: function(value, index, values) {
+                                callback: function(value) {
                                     const label = this.getLabelForValue(value);
                                     return label.length > 16 ? label.substring(0, 16) + '...' : label;
                                 }
